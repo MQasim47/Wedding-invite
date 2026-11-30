@@ -64,7 +64,16 @@ export function createVenueSection() {
 
   const sectionTitle = el("h2", { class: "section-title-serif" }, t().venue.title);
 
-  const node = el("section", { class: "section", id: "venue" }, [sectionTitle, cardsWrap]);
+  // config.venueNote — same type and spacing as the dress code line on the
+  // cards, centred like them; shown regardless of invitation code. The
+  // scroll reveal sits on a wrapper (as it does on the cards) because it
+  // animates opacity to 1, which would override the line's own 0.92.
+  const noteEl = config.venueNote
+    ? el("p", { class: "venue-dresscode venue-note notranslate", translate: "no" }, resolveText(config.venueNote, getLang()))
+    : null;
+  const noteWrap = noteEl ? el("div", { class: "fade-up" }, [noteEl]) : null;
+
+  const node = el("section", { class: "section", id: "venue" }, [sectionTitle, cardsWrap, noteWrap]);
 
   function updateLang() {
     const lang = getLang();
@@ -77,6 +86,7 @@ export function createVenueSection() {
       dressCodeEl.hidden = codes.length === 0;
       mapBtn.lastChild.textContent = t().venue.openMaps;
     });
+    if (noteEl) noteEl.textContent = resolveText(config.venueNote, lang);
   }
 
   return { node, updateLang };

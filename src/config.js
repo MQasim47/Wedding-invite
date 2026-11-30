@@ -161,6 +161,15 @@ export const config = {
     },
   ],
 
+  // One practical line shown under the venue cards, alongside the dress
+  // codes, on every invitation (with or without a ?i= code). Set to null to
+  // remove it. Marked notranslate on render so browser auto-translation
+  // never rewrites the client's exact wording.
+  venueNote: {
+    en: "Adults only. We kindly ask that children do not attend.",
+    fr: "Réservé aux adultes. Nous vous prions de ne pas amener d'enfants.",
+  },
+
   // Dedicated section between "Our Story" and the calendar. Leave `photo`
   // empty for a drawn silhouette placeholder — drop a real optimized photo
   // path in later (see couple.photo above for the pipeline). An entry with

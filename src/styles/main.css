@@ -1234,6 +1234,12 @@ svg { display: block; }
   font-style: italic;
 }
 
+/* config.venueNote — inherits .venue-dresscode's type and spacing; sits
+   outside a card, so it centres itself. */
+.venue-note {
+  text-align: center;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;

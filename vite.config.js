@@ -86,6 +86,9 @@ export default defineConfig(async ({ command, mode }) => {
         input: {
           main: resolve("index.html"),
           checkin: resolve("checkin/index.html"),
+          // The printed entrance poster (/entrance/?e=...). Its own page so
+          // /checkin/ (the rotating staff-phone QR) stays exactly as it was.
+          entrance: resolve("entrance/index.html"),
         },
       },
     },

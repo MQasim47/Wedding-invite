@@ -1,0 +1,24 @@
+<!doctype html>
+<!--
+  Entrance check-in from the PRINTED poster (/entrance/?e=<poster key>).
+  The poster's URL never changes, so the server only accepts check-ins
+  through it while an admin has the door open, and the guest's invitation
+  code is always required. Separate from /checkin/ (the rotating staff-phone
+  QR), which is left exactly as it was.
+-->
+<html lang="en" translate="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="google" content="notranslate" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="__THEME_COLOR__" />
+    <title>Check-in · __META_TITLE__</title>
+  </head>
+  <body>
+    <main id="checkin" class="checkin" aria-live="polite"></main>
+    <script type="module" src="/src/entrance/main.js"></script>
+  </body>
+</html>

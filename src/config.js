@@ -260,8 +260,9 @@ export const config = {
       // narrow viewport widths. Sources point at the optimized WebP copies
       // (see couple.photo above and README's photo pipeline section).
       images: [
-        // Photoshoot set (shoot-01..20), shown first. 864px-wide WebP, q75,
-        // trimmed of screenshot chrome; positions checked per photo at 390px.
+        // Photoshoot set (shoot-01..21), the only photos shown since 2026-12-05.
+        // 864px-wide WebP, q75, trimmed of screenshot chrome; positions
+        // checked per photo at 390px.
         {
           src: "/images/couple/optimized/shoot-01.webp",
           alt: { en: "Dalida and Aimé hand in hand on grand stone steps", fr: "Dalida et Aimé main dans la main sur un grand escalier de pierre" },
@@ -363,45 +364,53 @@ export const config = {
           position: "0% center",
         },
         {
-          src: "/images/couple/optimized/first-photo.webp",
-          alt: { en: "Dalida and Aimé in elegant black formal wear", fr: "Dalida et Aimé en tenue formelle noire élégante" },
-          position: "center",
+          src: "/images/couple/optimized/shoot-21.webp",
+          alt: { en: "Dalida and Aimé beside a leather chair, she in a black and white gown", fr: "Dalida et Aimé près d'un fauteuil en cuir, elle en robe noire et blanche" },
+          position: "center 0%",
         },
-        {
-          src: "/images/couple/optimized/couple-1.webp",
-          alt: { en: "Aimé in a formal white tuxedo", fr: "Aimé en smoking blanc" },
-          position: "center 12%",
-        },
-        {
-          src: "/images/couple/optimized/couple-2.webp",
-          alt: { en: "Dalida and Aimé in elegant white attire", fr: "Dalida et Aimé en tenue blanche élégante" },
-          position: "center 15%",
-        },
-        {
-          src: "/images/couple/optimized/couple-3.webp",
-          alt: { en: "Dalida and Aimé in gold-embroidered attire", fr: "Dalida et Aimé en tenue brodée dorée" },
-          position: "center 15%",
-        },
-        {
-          src: "/images/couple/optimized/couple-4.webp",
-          alt: { en: "Dalida and Aimé, close together", fr: "Dalida et Aimé, tout près l'un de l'autre" },
-          position: "center 25%",
-        },
-        {
-          src: "/images/couple/optimized/couple-5.webp",
-          alt: { en: "Dalida and Aimé sharing a kiss in matching white outfits", fr: "Dalida et Aimé échangeant un baiser en tenues blanches assorties" },
-          position: "center",
-        },
-        {
-          src: "/images/couple/optimized/couple-6.webp",
-          alt: { en: "Dalida and Aimé in matching white tees and caps", fr: "Dalida et Aimé en t-shirts blancs et casquettes assortis" },
-          position: "center 15%",
-        },
-        {
-          src: "/images/couple/optimized/couple-7.webp",
-          alt: { en: "Dalida and Aimé in navy formal attire before a floral backdrop", fr: "Dalida et Aimé en tenue de soirée bleu marine devant un décor floral" },
-          position: "center 15%",
-        },
+        // Previous gallery photos, removed at the client's request on
+        // 2026-12-05. The files are still in public/images/couple/optimized/;
+        // uncomment these entries to show them again.
+        // {
+        //   src: "/images/couple/optimized/first-photo.webp",
+        //   alt: { en: "Dalida and Aimé in elegant black formal wear", fr: "Dalida et Aimé en tenue formelle noire élégante" },
+        //   position: "center",
+        // },
+        // {
+        //   src: "/images/couple/optimized/couple-1.webp",
+        //   alt: { en: "Aimé in a formal white tuxedo", fr: "Aimé en smoking blanc" },
+        //   position: "center 12%",
+        // },
+        // {
+        //   src: "/images/couple/optimized/couple-2.webp",
+        //   alt: { en: "Dalida and Aimé in elegant white attire", fr: "Dalida et Aimé en tenue blanche élégante" },
+        //   position: "center 15%",
+        // },
+        // {
+        //   src: "/images/couple/optimized/couple-3.webp",
+        //   alt: { en: "Dalida and Aimé in gold-embroidered attire", fr: "Dalida et Aimé en tenue brodée dorée" },
+        //   position: "center 15%",
+        // },
+        // {
+        //   src: "/images/couple/optimized/couple-4.webp",
+        //   alt: { en: "Dalida and Aimé, close together", fr: "Dalida et Aimé, tout près l'un de l'autre" },
+        //   position: "center 25%",
+        // },
+        // {
+        //   src: "/images/couple/optimized/couple-5.webp",
+        //   alt: { en: "Dalida and Aimé sharing a kiss in matching white outfits", fr: "Dalida et Aimé échangeant un baiser en tenues blanches assorties" },
+        //   position: "center",
+        // },
+        // {
+        //   src: "/images/couple/optimized/couple-6.webp",
+        //   alt: { en: "Dalida and Aimé in matching white tees and caps", fr: "Dalida et Aimé en t-shirts blancs et casquettes assortis" },
+        //   position: "center 15%",
+        // },
+        // {
+        //   src: "/images/couple/optimized/couple-7.webp",
+        //   alt: { en: "Dalida and Aimé in navy formal attire before a floral backdrop", fr: "Dalida et Aimé en tenue de soirée bleu marine devant un décor floral" },
+        //   position: "center 15%",
+        // },
       ],
     },
     dressCode: { enabled: false, text: { en: "", fr: "" } },

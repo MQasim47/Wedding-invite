@@ -260,6 +260,108 @@ export const config = {
       // narrow viewport widths. Sources point at the optimized WebP copies
       // (see couple.photo above and README's photo pipeline section).
       images: [
+        // Photoshoot set (shoot-01..20), shown first. 864px-wide WebP, q75,
+        // trimmed of screenshot chrome; positions checked per photo at 390px.
+        {
+          src: "/images/couple/optimized/shoot-01.webp",
+          alt: { en: "Dalida and Aimé hand in hand on grand stone steps", fr: "Dalida et Aimé main dans la main sur un grand escalier de pierre" },
+          position: "47% center",
+        },
+        {
+          src: "/images/couple/optimized/shoot-02.webp",
+          alt: { en: "Dalida and Aimé walking hand in hand down the steps", fr: "Dalida et Aimé descendant les marches main dans la main" },
+          position: "44% center",
+        },
+        {
+          src: "/images/couple/optimized/shoot-03.webp",
+          alt: { en: "Dalida and Aimé posing on the steps, she in a black and white gown", fr: "Dalida et Aimé posant sur les marches, elle en robe noire et blanche" },
+          position: "0% center",
+        },
+        {
+          src: "/images/couple/optimized/shoot-04.webp",
+          alt: { en: "Dalida and Aimé side by side on the stone steps", fr: "Dalida et Aimé côte à côte sur les marches de pierre" },
+          position: "12% center",
+        },
+        {
+          src: "/images/couple/optimized/shoot-05.webp",
+          alt: { en: "Aimé looking up at Dalida on a marble staircase", fr: "Aimé levant les yeux vers Dalida dans un escalier de marbre" },
+          position: "27% center",
+        },
+        {
+          src: "/images/couple/optimized/shoot-06.webp",
+          alt: { en: "Aimé in a white embellished jacket holding Dalida in an emerald gown", fr: "Aimé en veste blanche brodée enlaçant Dalida en robe émeraude" },
+          position: "center 0%",
+        },
+        {
+          src: "/images/couple/optimized/shoot-07.webp",
+          alt: { en: "Dalida and Aimé holding hands, she in a black ruffled gown", fr: "Dalida et Aimé se tenant la main, elle en robe noire à volants" },
+          position: "center 0%",
+        },
+        {
+          src: "/images/couple/optimized/shoot-08.webp",
+          alt: { en: "Dalida leaning into Aimé, in an emerald gown", fr: "Dalida blottie contre Aimé, en robe émeraude" },
+          position: "center 0%",
+        },
+        {
+          src: "/images/couple/optimized/shoot-09.webp",
+          alt: { en: "Dalida and Aimé sharing a kiss before a green backdrop", fr: "Dalida et Aimé échangeant un baiser devant un fond vert" },
+          position: "center 0%",
+        },
+        {
+          src: "/images/couple/optimized/shoot-10.webp",
+          alt: { en: "Dalida in a black and white gown before a green backdrop", fr: "Dalida en robe noire et blanche devant un fond vert" },
+          position: "center 0%",
+        },
+        {
+          src: "/images/couple/optimized/shoot-11.webp",
+          alt: { en: "Dalida in a black and white gown with a flowing train", fr: "Dalida en robe noire et blanche à longue traîne" },
+          position: "center 0%",
+        },
+        {
+          src: "/images/couple/optimized/shoot-12.webp",
+          alt: { en: "Dalida and Aimé standing together beside a leather chair", fr: "Dalida et Aimé debout près d'un fauteuil en cuir" },
+          position: "center 0%",
+        },
+        {
+          src: "/images/couple/optimized/shoot-13.webp",
+          alt: { en: "Dalida and Aimé sharing a kiss", fr: "Dalida et Aimé échangeant un baiser" },
+          position: "center 0%",
+        },
+        {
+          src: "/images/couple/optimized/shoot-14.webp",
+          alt: { en: "Dalida and Aimé kissing beside a leather chair", fr: "Dalida et Aimé s'embrassant près d'un fauteuil en cuir" },
+          position: "center 0%",
+        },
+        {
+          src: "/images/couple/optimized/shoot-15.webp",
+          alt: { en: "Dalida and Aimé standing together before a green backdrop", fr: "Dalida et Aimé debout devant un fond vert" },
+          position: "0% center",
+        },
+        {
+          src: "/images/couple/optimized/shoot-16.webp",
+          alt: { en: "Aimé seated in a leather chair with Dalida standing beside him", fr: "Aimé assis dans un fauteuil en cuir, Dalida debout à ses côtés" },
+          position: "54% center",
+        },
+        {
+          src: "/images/couple/optimized/shoot-17.webp",
+          alt: { en: "Aimé seated with Dalida beside him before a green backdrop", fr: "Aimé assis, Dalida à ses côtés devant un fond vert" },
+          position: "69% center",
+        },
+        {
+          src: "/images/couple/optimized/shoot-18.webp",
+          alt: { en: "Dalida and Aimé kissing beside a leather chair", fr: "Dalida et Aimé s'embrassant près d'un fauteuil en cuir" },
+          position: "center 0%",
+        },
+        {
+          src: "/images/couple/optimized/shoot-19.webp",
+          alt: { en: "Dalida in a black gown beside a vase of dried flowers", fr: "Dalida en robe noire près d'un vase de fleurs séchées" },
+          position: "center 0%",
+        },
+        {
+          src: "/images/couple/optimized/shoot-20.webp",
+          alt: { en: "Dalida in a black ruffled gown", fr: "Dalida en robe noire à volants" },
+          position: "0% center",
+        },
         {
           src: "/images/couple/optimized/first-photo.webp",
           alt: { en: "Dalida and Aimé in elegant black formal wear", fr: "Dalida et Aimé en tenue formelle noire élégante" },

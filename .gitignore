@@ -33,3 +33,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Client photo originals (2026-12-05) — only the optimized shoot-*.webp
+# copies in public/images/couple/optimized/ are committed.
+/new-photos/

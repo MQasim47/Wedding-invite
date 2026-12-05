@@ -24,13 +24,16 @@ export const config = {
     // optimized WebP copy produced by `npm run optimize:photos` — never the
     // raw original. `position` is a CSS object-position value, tuned per
     // photo so faces stay in frame when cropped to the frame's aspect ratio.
+    // front-pic.webp since 2026-12-05 (the previous photo, first-photo.webp,
+    // is still in the repo, unreferenced). Full-length portrait: 50% keeps
+    // both their heads and their feet inside the 4:5 frame.
     photo: {
-      src: "/images/couple/optimized/first-photo.webp",
+      src: "/images/couple/optimized/front-pic.webp",
       alt: {
-        en: "Dalida and Aimé in elegant black formal wear",
-        fr: "Dalida et Aimé en tenue formelle noire élégante",
+        en: "Dalida and Aimé beside a leather chair, she in a black and white gown",
+        fr: "Dalida et Aimé près d'un fauteuil en cuir, elle en robe noire et blanche",
       },
-      position: "center",
+      position: "center 50%",
     },
   },
 
@@ -260,7 +263,7 @@ export const config = {
       // narrow viewport widths. Sources point at the optimized WebP copies
       // (see couple.photo above and README's photo pipeline section).
       images: [
-        // Photoshoot set (shoot-01..21), the only photos shown since 2026-12-05.
+        // Photoshoot set (shoot-01..20), the only photos shown since 2026-12-05.
         // 864px-wide WebP, q75, trimmed of screenshot chrome; positions
         // checked per photo at 390px.
         {
@@ -363,11 +366,13 @@ export const config = {
           alt: { en: "Dalida in a black ruffled gown", fr: "Dalida en robe noire à volants" },
           position: "0% center",
         },
-        {
-          src: "/images/couple/optimized/shoot-21.webp",
-          alt: { en: "Dalida and Aimé beside a leather chair, she in a black and white gown", fr: "Dalida et Aimé près d'un fauteuil en cuir, elle en robe noire et blanche" },
-          position: "center 0%",
-        },
+        // shoot-21 is the same photo as the Our Story photo (front-pic.webp),
+        // so it is left out of the gallery.
+        // {
+        //   src: "/images/couple/optimized/shoot-21.webp",
+        //   alt: { en: "Dalida and Aimé beside a leather chair, she in a black and white gown", fr: "Dalida et Aimé près d'un fauteuil en cuir, elle en robe noire et blanche" },
+        //   position: "center 0%",
+        // },
         // Previous gallery photos, removed at the client's request on
         // 2026-12-05. The files are still in public/images/couple/optimized/;
         // uncomment these entries to show them again.
